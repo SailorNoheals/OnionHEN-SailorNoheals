@@ -1,4 +1,4 @@
-This version of OnionHEN is a customization and repackaging of Kstuff inside of OnionHEN, adding some small QoL changes to the original. This includes:
+This version of OnionHEN is a customization and repackaging by Sailor Noheals, allowing newer versions of Kstuff inside of OnionHEN, and adding some small QoL changes to the original. This includes:
 
 - More visible performance overlay bar (actual color may vary in different versions, based on feedback)
 - Timing changes to rest mode recovery, typically allowing kstuff to restore before the toolbox is reinjected, improving stability and reducing game crashes due to conflicts at recovery.
