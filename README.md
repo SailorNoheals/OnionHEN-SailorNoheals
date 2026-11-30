@@ -5,4 +5,4 @@ This version of OnionHEN is a customization and repackaging by Sailor Noheals, a
 - Changes to the default settings that the toolbox comes with
 - Bundling newer versions of Kstuff than were previously included in OnionHEN. This improves FPKG compatibility up to firmwares 13.60.
 
-DISCLAIMER: The bundled versions of Kstuff are, and remain the work of Drakmor, and any other contributor to that project. Credit to those who worked hard on it.
+DISCLAIMER: The bundled versions of Kstuff are, and remain the work of Drakmor, ArkSama, sleirsgoevy, zecoxao, and any other contributor to that project. Credit to those who worked hard on it.
