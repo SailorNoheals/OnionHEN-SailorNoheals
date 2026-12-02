@@ -7,6 +7,6 @@ Latest version of Kstuff bundled here: Kstuff NG v1.02 by EchoStretch.
 - Bundling newer versions of Kstuff than were previously included in OnionHEN. This improves FPKG compatibility up to firmwares 13.60.
 - Additional debug messages on startup to monitor OnionHEN's startup for issues.
 - A new toggle for additional debug messages to appear during OnionHEN's startup. Useful for showing startup issues to me.
-- Startup crashes have been reduced in firmware 13.60.
+- Startup crashes have been reduced in firmware 13.60. If they occur, make sure the additional messages toggle is enabled.
 
 DISCLAIMER: The bundled versions of Kstuff are, and remain the work of Drakmor, ArkSama, sleirsgoevy, zecoxao, and any other contributor to that project. Credit to those who worked hard on it.
