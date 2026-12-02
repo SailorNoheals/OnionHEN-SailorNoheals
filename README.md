@@ -4,7 +4,7 @@ This version of OnionHEN is a customization and repackaging by Sailor Noheals, a
 - Timing changes to rest mode recovery, typically allowing kstuff to restore before the toolbox is reinjected, improving stability and reducing game crashes due to conflicts at recovery.
 - Changes to the default settings that the toolbox comes with
 - Bundling newer versions of Kstuff than were previously included in OnionHEN. This improves FPKG compatibility up to firmwares 13.60.
-
-NOTE: Do NOT run another kstuff payload alongside OnionHEN. OnionHEN bundles kstuff already. If you attempt to run OnionHEN while another Kstuff is running, the console may hang or Kernel Panic. If this happens, power off the PS5 and restart. Once it comes back up, try OnionHEN again, but make sure not to run another kstuff alongside it.
+- Additional debug messages on startup to monitor OnionHEN's startup for issues.
+- A new toggle for additional debug messages to appear during OnionHEN's startup. Useful for showing startup issues to me.
 
 DISCLAIMER: The bundled versions of Kstuff are, and remain the work of Drakmor, ArkSama, sleirsgoevy, zecoxao, and any other contributor to that project. Credit to those who worked hard on it.
